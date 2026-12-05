@@ -32,7 +32,7 @@
 
 ###
 
-<p align="left">I'm Officially Student <br><br>- 🔭 I’m working as software and electrical engineer<br>- 📚 I'm currently learning everything about technology (especially AI)<br>- ⚡ Sometimes i become a gamer</p>
+<p align="left">I'm Officially Engineer <br><br>- 🔭 I’m working as software and electrical engineer<br>- 📚 I'm currently learning everything about technology (especially AI)<br>- ⚡ Sometimes i become a gamer</p>
 
 ###
 
